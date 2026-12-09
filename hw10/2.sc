@@ -2,9 +2,9 @@
 //@Logika: --manual 
 
 //YOU DO THIS
-//FIRST, write an appropriate function contract (think about what addFive returns in terms of
+//FIRST, write an appropriate function contract (think about what multExample returns in terms of
   //its parameter.
-//NEXT, add proof blocks in the addFive function and the test code
+//NEXT, add proof blocks in the multExample function and the test code
 //When you finish, the assert statement should be verified
 
 //You should not make any changes other than adding the function contract and the proof blocks
@@ -13,7 +13,7 @@ import org.sireum._
 import org.sireum.justification._
 import org.sireum.justification.natded.prop._
 
-def addFive(x: Z): Z = {
+def multExample(x: Z): Z = {
   //WRITE FUNCTION CONTRACT
   Contract(
     Ensures(
@@ -48,10 +48,4 @@ val a: Z = 8
 
 var addTest: Z = addFive(12-a)
 
-Deduce(
-  1 ( addTest == 5 * (12 - a)) by Premise,
-  2 ( a == 8) by Premise,
-  3 ( addTest == 20 ) by Algebra*(1,2)
-)
-
-assert(addTest == 20)
+assert(test == 20)
